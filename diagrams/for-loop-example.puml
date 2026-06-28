@@ -1,0 +1,11 @@
+@startuml
+skinparam defaultFontName Liberation Sans
+title Luồng xử lý for_loop_example.sh
+start
+:n = 0;
+while (n <= 10?) is (Có)
+  :Tính và in 2^n;
+  :n = n + 1;
+endwhile (Không)
+stop
+@enduml

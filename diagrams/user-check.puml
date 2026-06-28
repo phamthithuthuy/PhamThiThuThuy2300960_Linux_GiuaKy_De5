@@ -1,0 +1,12 @@
+@startuml
+skinparam defaultFontName Liberation Sans
+title Luồng xử lý user_check.sh
+start
+:Nhập tên user;
+if (Lệnh id tìm thấy user?) then (Có)
+  :In "User hợp lệ";
+else (Không)
+  :In "User không tồn tại";
+endif
+stop
+@enduml

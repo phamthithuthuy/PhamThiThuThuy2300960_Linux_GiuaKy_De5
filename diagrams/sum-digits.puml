@@ -1,0 +1,18 @@
+@startuml
+skinparam defaultFontName Liberation Sans
+title Luồng xử lý sum_digits.py
+start
+:Nhập số nguyên dương;
+if (Số <= 0?) then (Có)
+  :Thông báo dữ liệu không hợp lệ;
+  stop
+else (Không)
+  :digit_sum = 0;
+  while (number > 0?) is (Có)
+    :Cộng chữ số cuối vào digit_sum;
+    :Bỏ chữ số cuối;
+  endwhile (Không)
+  :In tổng các chữ số;
+endif
+stop
+@enduml
